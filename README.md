@@ -1,9 +1,9 @@
   <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&amp;color=%2338C2FF&amp;size=50&amp;center=true&amp;vCenter=true&amp;height=60&amp;width=600&amp;lines=Heyyy!+I'm+Shourya+%3C3;TN+is+me!!!;Welcome+to+my+profile!" alt="Title">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&amp;color=%2338C2FF&amp;size=50&amp;center=true&amp;vCenter=true&amp;height=60&amp;width=600&amp;lines=Heyyy!+I'm+Yamaguzi+%3C3;YO+is+me!!!;Welcome+to+my+profile!" alt="Title">
 </div>
 <h2 id="-about-me"><img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="50px" height="50px"> About Me</h2>
 <ul>
-<li>:credit_card: My full name is <strong>Yamagu Okamura</strong> <img src="https://i.pinimg.com/originals/df/1a/ff/df1aff8395678d11b99b575f0e3b19d5.gif" width="400" align="right"></li>
+<li>:credit_card: My full name is <strong>Yamaguzi Okamura</strong> <img src="https://i.pinimg.com/originals/df/1a/ff/df1aff8395678d11b99b575f0e3b19d5.gif" width="400" align="right"></li>
 <li>:school: I’m currently the Final year student at <strong>IIT Kharagpur</strong></li>
 <li>:books: My major is <strong>Full Stack and AI Engineering</strong></li>
 <li>:earth_asia: I’m living now in <strong>Tochigi, Japan</strong></li>
