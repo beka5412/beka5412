@@ -3,12 +3,12 @@
 </div>
 <h2 id="-about-me"><img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="50px" height="50px"> About Me</h2>
 <ul>
-<li>:credit_card: My full name is <strong>Shourya Sharma</strong> <img src="https://i.pinimg.com/originals/df/1a/ff/df1aff8395678d11b99b575f0e3b19d5.gif" width="400" align="right"></li>
+<li>:credit_card: My full name is <strong>Yamagu Okamura</strong> <img src="https://i.pinimg.com/originals/df/1a/ff/df1aff8395678d11b99b575f0e3b19d5.gif" width="400" align="right"></li>
 <li>:school: I’m currently the Final year student at <strong>IIT Kharagpur</strong></li>
-<li>:books: My major is <strong>Software Engineering</strong></li>
-<li>:earth_asia: I’m living now in <strong>Kharagpur, West Bengal, India</strong></li>
+<li>:books: My major is <strong>Full Stack and AI Engineering</strong></li>
+<li>:earth_asia: I’m living now in <strong>Tochigi, Japan</strong></li>
 <li>:sweat_smile: I’m a intermediate in coding :penguin:</li>
-<li>:monocle_face: I’m interested in coding, sleeping, and watching film</li>
+<li>:monocle_face: I’m interested in coding, playing sports, reading book.</li>
 <li>:sunglasses: My quote is <strong><em>“It’s never too late - never too late to start over, never too late to be happy”</em></strong></li>
 <li>:ok_hand: Fun fact: have problem :point_right: sleep, happy :point_right: sleep, sad :point_right: sleep ~~ everything :point_right: sleep</li>
 </ul>
