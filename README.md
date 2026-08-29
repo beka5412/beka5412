@@ -1,5 +1,5 @@
   <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&amp;color=%2338C2FF&amp;size=50&amp;center=true&amp;vCenter=true&amp;height=60&amp;width=600&amp;lines=Heyyy!+I'm+Yamaguzi+%3C3;YO+is+me!!!;Welcome+to+my+profile!" alt="Title">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&amp;color=%2338C2FF&amp;size=50&amp;center=true&amp;vCenter=true&amp;height=60&amp;width=600&amp;lines=Heyyy!+I'm++%3C3;YO+is+me!!!;Welcome+to+my+profile!" alt="Title">
 </div>
 <h2 id="-about-me"><img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="50px" height="50px"> About Me</h2>
 <ul>
